@@ -1,6 +1,6 @@
 # About Me:
 Hi! I'm Prathviraj Ahirwar, an undergraduate Computer Science engineering student.
-Aspiring Data Analyst | Python | SQL | Excel | Exploring Data Analytics & Business Intelligence
+Aspiring Data Scientist | Python | SQL | Excel | Exploring Data Analytics & Business Intelligence
 
 ## Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prathvirajahirwar11/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prathviszn@gmail.com)
