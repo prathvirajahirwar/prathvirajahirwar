@@ -1,5 +1,6 @@
 # About Me:
 Hi! I'm Prathviraj Ahirwar, an undergraduate Computer Science engineering student.
+Data Analyst Intern at @SapphireIQ
 Aspiring Data Scientist | Python | SQL | Excel | Exploring Data Analytics & Business Intelligence
 
 ## Socials:
